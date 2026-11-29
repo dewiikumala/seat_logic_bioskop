@@ -77,8 +77,8 @@ def render_seat_grid(puzzle):
         """, unsafe_allow_html=True)
         st.caption("Klik kursi kosong untuk menempatkan X atau Y. Gunakan tombol Pilih X/Y untuk berganti penonton.")
 
-def render_clues(puzzle, puzzle_title):
-    st.markdown(f'<h3 class="puzzle-title">{puzzle_title}</h3>', unsafe_allow_html=True)
+def render_clues(puzzle):
+    st.markdown(f'<h3 class="puzzle-title">Soal {st.session_state.puzzle_id}</h3>', unsafe_allow_html=True)
     st.markdown('<div class="clue-heading">Petunjuk:</div>', unsafe_allow_html=True)
     for number, clue in enumerate(puzzle["rules"], start=1):
         st.markdown(f"{number}. {clue}")
@@ -124,13 +124,13 @@ def render_player_controls(puzzle):
 
 
 
-def render_player_mode(puzzle, puzzle_title):
+def render_player_mode(puzzle):
     init_player_state()
     left, right = st.columns([1.08, 1], gap="large")
     with left:
         render_seat_grid(puzzle)
     with right:
         with st.container(key="side_panel"):
-            render_clues(puzzle, puzzle_title)
+            render_clues(puzzle)
             st.divider()
             render_player_controls(puzzle)
