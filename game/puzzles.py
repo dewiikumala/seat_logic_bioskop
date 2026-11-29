@@ -1,17 +1,5 @@
 """
-puzzles.py — Lima soal tetap (data statis, TASK A).
-
-Isi diambil APA ADANYA dari seat_logic_bioskop.html (known, rules, checks,
-solution, explanation).  Tidak ada Random Puzzle Generator.
-
-Format `checks` (satu entri = satu petunjuk, urutannya sama dengan `rules`):
-    ("offset", subjek, referensi, delta_baris, delta_kolom)
-    ("same_row", a, b)             ("same_col", a, b)
-    ("column_right_of", a, b)      ("column_equal", a, nomor_kolom)
-    ("between_vertical", a, b, c)  ("one_empty_between", a, b)
-    ("no_one_behind", a)           ("front_not_adjacent", a, b)
-    ("row_at_least", a, nomor_baris)
-    ("equal_row_distance", a, b, c)
+puzzles.py — Lima soal tetap Seat Logic Bioskop.
 """
 
 PUZZLES = {
@@ -102,11 +90,10 @@ PUZZLES = {
     },
 }
 
-PUZZLE_IDS = tuple(sorted(PUZZLES))      # (1, 2, 3, 4, 5)
+PUZZLE_IDS = tuple(sorted(PUZZLES))
 
 
 def get_puzzle(number):
-    """Ambil satu soal berdasarkan nomor (1-5)."""
     try:
         return PUZZLES[int(number)]
     except (KeyError, ValueError, TypeError):
