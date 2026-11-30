@@ -1,11 +1,10 @@
 """
-algorithm/__init__.py
+utils/__init__.py
 
-Ekspor publik modul algorithm:
-  solve      — jalankan DFS untuk satu puzzle, kembalikan solusi atau None.
-  run_solver — seperti solve tetapi juga kembalikan SearchStatistics dan log.
+Ekspor publik modul utils:
+  SearchStatistics — kelas pencatatan statistik pencarian DFS.
 """
 
-from algorithm.dfs import solve, run_solver
+from utils.statistics import SearchStatistics
 
-__all__ = ["solve", "run_solver"]
+__all__ = ["SearchStatistics"]
