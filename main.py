@@ -17,23 +17,71 @@ st.markdown(
     """
     <style>
     [data-testid="stHeader"],
+    header[data-testid="stHeader"],
     [data-testid="stToolbar"],
     [data-testid="stDecoration"],
+    [data-testid="stStatusWidget"],
+    [data-testid="stSidebar"],
+    #MainMenu,
     footer {
         display: none !important;
     }
-    .stApp {
-        background: #eae5f2;
-    }
-    .block-container {
+    html,
+    body,
+    .stApp,
+    [data-testid="stApp"],
+    [data-testid="stAppViewContainer"],
+    .stAppViewContainer,
+    [data-testid="stMain"],
+    .stMain,
+    section.main {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
         max-width: 100% !important;
+        overflow-x: hidden !important;
+        background: #eae5f2 !important;
+    }
+    [data-testid="stMainBlockContainer"],
+    .stMainBlockContainer,
+    .block-container,
+    [data-testid="stAppViewBlockContainer"] {
+        max-width: 100% !important;
+        width: 100% !important;
         padding: 0 !important;
         margin: 0 !important;
     }
+    [data-testid="stVerticalBlock"],
+    [data-testid="stVerticalBlockBorderWrapper"],
+    [data-testid="stElementContainer"],
+    .element-container,
+    [data-testid="stCustomComponentV1"],
+    [data-testid="stIFrame"] {
+        padding: 0 !important;
+        margin: 0 !important;
+        gap: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        border: none !important;
+    }
+    [data-testid="stElementContainer"]:has(style),
+    .element-container:has(style) {
+        display: none !important;
+        height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+    [data-testid="stCustomComponentV1"] iframe,
+    [data-testid="stIFrame"] iframe,
     iframe[title*="seat_logic"] {
         width: 100% !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
         min-height: 100vh !important;
         border: none !important;
+        outline: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
         display: block !important;
     }
     </style>
