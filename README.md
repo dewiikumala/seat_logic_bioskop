@@ -1,7 +1,5 @@
 # Seat Logic Bioskop — Pixel Arcade (Hybrid Streamlit + React)
 
-Versi Streamlit dengan **tampilan 100% identik versi React** (*React Custom Component* siap pakai) yang dipadukan dengan backend logika Python (`game/`).
-
 ## Kelebihan Versi Hybrid Ini
 - **Tinggal Copy-Paste & Jalankan**: Bundle React sudah dibuild ke dalam `frontend_dist/` sehingga kamu **tidak perlu install Node.js** di komputermu.
 - **Tampilan & UX 100% Sama dengan React**: Title Screen animasi marquee, pixel SVG sprite di kursi & HUD, suara 8-bit Web Audio, shortcut keyboard (`X/Y`, `R`, `T`, `M`, `Esc`), Light/Dark Mode, dan modal Victory/Jeda/Panduan berjalan instan di browser tanpa kedip.
